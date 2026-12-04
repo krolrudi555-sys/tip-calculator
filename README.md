@@ -4,34 +4,30 @@ A simple command-line Python application that calculates tips, the total bill, a
 
 ## Features
 
-- Calculates tip amount based on a user-defined percentage
-- Calculates the total amount (bill + tip)
-- Splits the total amount among any number of people
-- Input validation:
-  - Rejects non-numeric input (letters, symbols, etc.)
-  - Ensures values are greater than zero
-  - Prevents division by zero when splitting the bill
-- Clear, user-friendly error messages
+*   Calculates tip amount based on a user-defined percentage
+*   Calculates the total amount (bill + tip)
+*   Splits the total amount among any number of people
+*   Input validation:
+    *   Rejects non-numeric input (letters, symbols, etc.)
+    *   Ensures values are greater than zero
+    *   Prevents division by zero when splitting the bill
+*   Clear, user-friendly error messages
 
 ## Tech Stack
 
-- Python 3.6+
+*   Python 3.6+
 
 ## How to Run
 
-1. Make sure you have Python 3 installed.
-2. Clone this repository:
-   ```bash
-   git clone https://github.com/krolrudi555-sys/tip-calculator.git
-   cd tip-calculator
-
-3. Run the script:
-```bash
-python tip_calculator.py
+1.  Make sure you have Python 3 installed.
+2.  Clone this repository:
+    git clone https://github.com/krolrudis555-sys/tip-calculator.git
+    cd tip-calculator
+3.  Run the script:
+    python tip_calculator.py
 
 ## Example Usage
 
-```text
 === Tip Calculator ===
 Enter the bill amount: 1000
 Enter the tip percentage (e.g., 10, 15, or 20): 10
@@ -44,7 +40,6 @@ Amount per person: 275.00
 
 ## Project Structure
 
-```text
 tip-calculator/
 ├── tip_calculator.py   # Main application script
 ├── README.md           # Project documentation
