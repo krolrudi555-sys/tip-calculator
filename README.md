@@ -21,7 +21,7 @@ A simple command-line Python application that calculates tips, the total bill, a
 
 1.  Make sure you have Python 3 installed.
 2.  Clone this repository:
-    git clone https://github.com/krolrudis555-sys/tip-calculator.git
+    git clone https://github.com/krolrudis555-sys/tip-calculator
     cd tip-calculator
 3.  Run the script:
     python tip_calculator.py
