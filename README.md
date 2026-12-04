@@ -37,6 +37,9 @@ Tip: 100.00
 Total amount: 1100.00
 Amount per person: 275.00
 
+## Project Structure
+
+```text
 tip-calculator/
 ├── tip_calculator.py   # Main application script
 ├── README.md           # Project documentation
