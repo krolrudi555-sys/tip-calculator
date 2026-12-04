@@ -25,8 +25,13 @@ A simple command-line Python application that calculates tips, the total bill, a
    git clone https://github.com/krolrudi555-sys/tip-calculator.git
    cd tip-calculator
 
+3. Run the script:
+```bash
 python tip_calculator.py
 
+## Example Usage
+
+```text
 === Tip Calculator ===
 Enter the bill amount: 1000
 Enter the tip percentage (e.g., 10, 15, or 20): 10
